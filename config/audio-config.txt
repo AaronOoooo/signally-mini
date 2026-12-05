@@ -1,0 +1,6 @@
+# Reference snippet only; do not replace the complete firmware config.
+# Disable existing onboard audio setting globally and add these under [all].
+[all]
+dtparam=audio=off
+dtparam=i2s=on
+dtoverlay=hifiberry-dac
