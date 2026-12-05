@@ -4,14 +4,17 @@
 - [x] Native Speaker pHAT audio, NPR playback, startup service
 - [x] Read-only filesystem protection and backup image
 - [x] Power and network interruption recovery observed
-- [ ] Review repository and publish initial tag
+- [x] Review repository and publish initial tag
 - [ ] Validate installer on a spare SD card, not the working radio
 
 ## v0.0.2 — The Speedy Masterpiece
-- [ ] Investigate cloud-init and repeated Netplan generation during NetworkManager startup
-- [ ] Preserve Wi-Fi credentials and SSH access; prepare rollback before network changes
-- [ ] Measure startup after each change; aspirational target 60–90 seconds
-- [ ] Restore filesystem protection and repeat recovery tests
+- [x] Investigate cloud-init and repeated Netplan generation during NetworkManager startup
+- [x] Preserve Wi-Fi credentials and SSH access; prepare rollback before network changes
+- [x] Measure startup after each change; aspirational target 60–90 seconds
+- [x] Restore filesystem protection and repeat recovery tests
+
+- [x] Confirm power and internet recovery; back up v0.0.2 image to NAS
+- [ ] Improve DNS portability in a future release
 
 ## v0.0.3 — The Talking Masterpiece
 - [ ] Prerecorded British female voice announcement: “The Weak Masterpiece presents... Signally Mini. Now connecting to NPR.”

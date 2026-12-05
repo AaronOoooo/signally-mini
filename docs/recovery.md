@@ -9,3 +9,7 @@
 - For restoration, use the private SD image with an imaging utility to WRITE to a verified spare card of adequate capacity. This erases the target. Never publish the image or credentials.
 
 The service restarts MPV after exit, not necessarily after every possible network stall. One router interruption test succeeded; future reliability testing remains useful.
+
+## v0.0.2
+
+Check `systemctl is-active systemd-networkd wpa_supplicant@wlan0`, `ip -4 route`, `getent hosts npr-ice.streamguys1.com`, and `cat /etc/resolv.conf` for connection problems. The private v0.0.2 SD image is the preferred recovery path. See [network optimization](network-optimization.md).

@@ -16,3 +16,7 @@ Copy this repository to a fresh writable Pi, then run `sudo bash install.sh`. It
 6. From repository root: `sudo install -m 644 systemd/signally-mini.service /etc/systemd/system/signally-mini.service`, `sudo systemctl daemon-reload`, `sudo systemctl enable --now signally-mini.service`.
 7. Verify actual sound and `systemctl status signally-mini.service --no-pager`.
 8. Follow filesystem protection guide before deliberate power-loss testing.
+
+## v0.0.2 networking
+
+The installer installs the updated radio service but does not migrate networking. See [network optimization](network-optimization.md) for the tested prototype configuration and limitations. Do not perform remote network changes without a backup and local recovery access.

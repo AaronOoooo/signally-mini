@@ -1,15 +1,14 @@
 [Unit]
 Description=Signally Mini Internet Radio
-After=network-online.target sound.target
-Wants=network-online.target
+After=network.target sound.target
 StartLimitIntervalSec=0
 
 [Service]
 Type=simple
 User=pi
-ExecStart=/usr/bin/mpv --no-video --no-terminal --ao=alsa --audio-device=alsa/plughw:CARD=sndrpihifiberry,DEV=0 --volume=100 https://npr-ice.streamguys1.com/live.mp3
+ExecStart=/usr/bin/mpv --no-video --no-terminal --network-timeout=10 --ao=alsa --audio-device=alsa/plughw:CARD=sndrpihifiberry,DEV=0 --volume=100 https://npr-ice.streamguys1.com/live.mp3
 Restart=always
-RestartSec=10
+RestartSec=5
 
 [Install]
 WantedBy=multi-user.target
